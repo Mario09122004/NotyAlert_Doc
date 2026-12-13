@@ -1,6 +1,6 @@
 # Términos y Condiciones de Uso (TyC) / Terms and Conditions - NotyAlert
 
-**Última actualización / Last updated**: 6 de Noviembre de 2026 / November 6, 2026  
+**Última actualización / Last updated**: 13 de Diciembre de 2026 / December 13, 2026  
 **Aplicación / Application**: NotyAlert (Android)  
 **Desarrollador / Developer**: Mario Lira (<mario.alberto.lira.zamora@gmail.com>)
 
@@ -9,12 +9,12 @@
 ## 🇲🇽 Versión en Español
 
 ### 1. Aceptación de los Términos y Perfeccionamiento del Contrato
-Al descargar, instalar, adquirir, acceder o utilizar la aplicación móvil **NotyAlert**, el usuario declara ser mayor de edad o contar con la debida autorización legal y acepta expresamente quedar vinculado de manera irrevocable por los presentes Términos y Condiciones, así como por nuestra Política de Privacidad y el Acuerdo de Licencia de Usuario Final (EULA), todos ellos regidos por las leyes federales de los **Estados Unidos Mexicanos**. Si el usuario no está de acuerdo con la totalidad de estas estipulaciones, debe abstenerse de instalar la aplicación o desinstalarla y cesar todo uso de manera inmediata.
+Al descargar, instalar, acceder o utilizar la aplicación móvil **NotyAlert**, el usuario declara ser mayor de edad o contar con la debida autorización legal y acepta expresamente quedar vinculado de manera irrevocable por los presentes Términos y Condiciones, así como por nuestra Política de Privacidad y el Acuerdo de Licencia de Usuario Final (EULA), todos ellos regidos por las leyes federales de los **Estados Unidos Mexicanos**. Si el usuario no está de acuerdo con la totalidad de estas estipulaciones, debe abstenerse de instalar la aplicación o desinstalarla y cesar todo uso de manera inmediata.
 
 ### 2. Naturaleza del Servicio: Recordatorios y Temporización Local
 - **Operación Técnica Basada en Temporizadores y Notificaciones Locales**: NotyAlert es una utilidad de software diseñada para la asistencia en la organización y productividad personal cotidiana. Su funcionamiento técnico consiste en programar eventos de tiempo en el programador interno del sistema operativo Android (`AlarmManager`) y disparar notificaciones locales (`POST_NOTIFICATIONS`) visuales, sonoras y vibratorias, incluyendo ciclos repetitivos de insistencia configurados por el usuario (*Nagging Mode*).
 - **Distinción respecto a Sistemas de Emergencia**: El usuario comprende que NotyAlert **NO es un dispositivo de alarma sonora física continua de emergencia, ni un reloj despertador de misión crítica, ni un equipo de advertencia de seguridad industrial**. Su emisión sonora y visual depende por completo de las configuraciones del teléfono (volumen de notificaciones, modo silencio/vibración, modos de concentración o *"No Molestar"*, y prioridades de los canales de notificación de Android).
-- **Modelo Comercial de Pago Único**: NotyAlert se distribuye mediante una transacción de compra única (*one-time purchase*) procesada a través de Google Play Store, libre de tarifas periódicas recurrentes, costos ocultos o publicidad integrada.
+- **Distribución Gratuita (Sin Costo ni Anuncios)**: NotyAlert se distribuye de forma completamente gratuita (*freeware*) a través de Google Play Store, libre de precios de compra, tarifas periódicas recurrentes, compras dentro de la aplicación (*in-app purchases*), costos ocultos o publicidad integrada.
 
 ### 3. Exclusión Total de Actividades de Alto Riesgo (No para Medicamentos ni Salud) ⚠️
 > **ADVERTENCIA EXPRESA Y LIMITACIÓN ESTRICTA DE USO (*HIGH-RISK ACTIVITIES*)**:  
@@ -36,12 +36,11 @@ El usuario reconoce y acepta de manera informada que la entrega y sonido oportun
 ### 5. Exclusión de Garantías ("AS IS") y Límite Cuantitativo de Responsabilidad (*Cap on Liability*)
 - **Suministro "Tal Cual"**: NotyAlert se pone a disposición del usuario "TAL CUAL" (*AS IS*) y "SEGÚN DISPONIBILIDAD" (*AS AVAILABLE*), sin garantías de ningún tipo, expresas o implícitas, incluyendo sin limitación garantías de comerciabilidad, idoneidad para un propósito particular, disponibilidad ininterrumpida o ausencia total de errores de software.
 - **Deslinde de Daños Consecuenciales**: En la máxima medida autorizada por la ley aplicable, el desarrollador no será responsable frente al usuario ni frente a terceros por daños indirectos, incidentales, punitivos, especiales, lucro cesante, pérdida de ingresos, pérdida de oportunidades de negocio, daños a la salud o pérdidas de información local ocasionadas por el uso, mal uso, retraso o falla en la entrega de notificaciones de NotyAlert.
-- **Tope Máximo de Responsabilidad Patrimonial (*Cap on Liability*)**: En aquellos supuestos en que la legislación aplicable no permita la exclusión absoluta de responsabilidad, la responsabilidad total acumulada del desarrollador frente al usuario por cualquier reclamación, demanda o acción contractual o extracontractual, **quedará expresamente limitada al monto neto efectivamente pagado por el usuario por la compra de NotyAlert en Google Play Store**.
+- **Tope Máximo de Responsabilidad Patrimonial (*Cap on Liability*)**: Dado que NotyAlert se ofrece al público de forma gratuita y sin contraprestación económica (0.00 MXN), en aquellos supuestos en que la legislación aplicable no permita la exclusión absoluta de responsabilidad, la responsabilidad total acumulada del desarrollador frente al usuario por cualquier reclamación, demanda o acción contractual o extracontractual **quedará expresamente limitada al monto efectivamente pagado por el usuario por la aplicación, es decir, cero pesos (0.00 MXN)**, o al mínimo legal irrenunciable que establezca la normativa imperativa aplicable.
 
-### 6. Condiciones Comerciales, Pagos y Reembolsos (Google Play Billing)
-- **Comerciante de Registro (*Merchant of Record*)**: La comercialización, cobro, facturación, retención de impuestos locales y procesamiento de pago de NotyAlert se efectúa de manera exclusiva a través de **Google Play Store (Google LLC)**. El desarrollador no tiene acceso a sus datos bancarios, instrumentos de pago ni números de tarjeta.
-- **Gestión de Reembolsos**: Toda solicitud de reembolso o devolución se rige en su totalidad por las **Políticas de Reembolso de Google Play Store**. Si el usuario no queda satisfecho con el software, deberá canalizar su solicitud de devolución a través de los mecanismos automatizados de Google Play en los plazos y condiciones definidos por Google.
-- **Consumidores de la Unión Europea**: De conformidad con la Directiva Europea de Derechos del Consumidor (Directiva 2011/83/UE), el usuario reconoce y consiente que, al comenzar la descarga o instalación del contenido digital, la ejecución de la prestación da inicio de forma inmediata, perdiendo expresamente su derecho de desistimiento de 14 días conforme al régimen de excepciones de suministro de software digital.
+### 6. Gratuidad, Distribución Oficial y Ausencia de Compras
+- **Licencia de Uso Gratuita**: La descarga, instalación y uso de NotyAlert a través de **Google Play Store (Google LLC)** es totalmente gratuita. El desarrollador no cobra por la aplicación, no solicita datos bancarios, instrumentos de pago ni números de tarjeta, ni procesa transacciones comerciales dentro de la aplicación.
+- **Ausencia de Compras Integradas y Reembolsos**: Al no existir cargos, suscripciones ni compras dentro de la aplicación (*in-app purchases*), no aplican cargos recurrentes, facturación ni procedimientos de reembolso. Cualquier copia obtenida fuera de Google Play Store se considera no autorizada.
 
 ### 7. Actualizaciones, Divisibilidad, Ley Aplicable y Jurisdicción
 - **Actualizaciones y Modificaciones**: El desarrollador se reserva el derecho de lanzar actualizaciones, mejoras o correcciones del software a través de Google Play Store, así como de actualizar estos Términos y Condiciones. El uso continuado de la app tras la publicación de cambios implicará la aceptación plena de los mismos.
@@ -53,12 +52,12 @@ El usuario reconoce y acepta de manera informada que la entrega y sonido oportun
 ## 🇺🇸 English Version
 
 ### 1. Acceptance of Terms & Contract Formation
-By downloading, installing, purchasing, accessing, or using the **NotyAlert** mobile application, you represent that you are of legal age or possess legal capacity, and expressly and irrevocably agree to be bound by these Terms and Conditions, our Privacy Policy, and the End User License Agreement (EULA), all governed under the federal laws of the **United Mexican States**. If you do not agree with any part of these terms, you must not install or use the application and must immediately uninstall it.
+By downloading, installing, accessing, or using the **NotyAlert** mobile application, you represent that you are of legal age or possess legal capacity, and expressly and irrevocably agree to be bound by these Terms and Conditions, our Privacy Policy, and the End User License Agreement (EULA), all governed under the federal laws of the **United Mexican States**. If you do not agree with any part of these terms, you must not install or use the application and must immediately uninstall it.
 
 ### 2. Nature of Service: Local Reminders & Scheduling
 - **Technical Operation via Local Timers and Notifications**: NotyAlert is a personal productivity and everyday reminder software utility. Its technical operation consists of scheduling events in the Android operating system scheduler (`AlarmManager`) and triggering standard local visual, audible, and haptic notifications (`POST_NOTIFICATIONS`), including user-configured persistent repetition cycles (*Nagging Mode*).
 - **Distinction from Emergency Systems**: You acknowledge that NotyAlert **is NOT an emergency continuous hardware alarm, a mission-critical alarm clock, or an industrial life-safety notification tool**. Audible and visual delivery depends entirely on device settings (notification volume, silent/vibrate mode, "Do Not Disturb" focus modes, and Android notification channel priorities).
-- **One-Time Purchase Model**: NotyAlert is distributed as a one-time upfront purchase processed via Google Play Store, free of recurring subscriptions, hidden fees, or embedded advertisements.
+- **Free Distribution (No Cost & Ad-Free)**: NotyAlert is distributed completely free of charge (*freeware*) via Google Play Store, free of purchase prices, recurring subscriptions, in-app purchases, hidden fees, or embedded advertisements.
 
 ### 3. Absolute Exclusion of High-Risk Activities (Not for Medication or Health) ⚠️
 > **EXPRESS WARNING & STRICT USE RESTRICTION (*HIGH-RISK ACTIVITIES*)**:  
@@ -80,12 +79,11 @@ You understand and agree that timely reminder delivery on Android is subject to 
 ### 5. Disclaimer of Warranties ("AS IS") & Monetary Cap on Liability
 - **Provided "AS IS"**: NotyAlert is provided on an "AS IS" and "AS AVAILABLE" basis, without warranties of any kind, whether express, implied, or statutory, including without limitation warranties of merchantability, fitness for a particular purpose, uninterrupted operation, or error-free performance.
 - **Exclusion of Consequential Damages**: To the maximum extent permitted by applicable law, the developer shall not be liable to you or any third party for any indirect, incidental, special, punitive, or consequential damages, loss of profits, loss of revenue, business interruption, health complications, or loss of local data arising from the use or inability to use the software, or from missed or delayed notifications.
-- **Monetary Cap on Liability**: In jurisdictions where absolute liability exclusions are restricted, the developer's total aggregate liability arising out of or related to this agreement or the software **shall be strictly limited to the actual amount paid by you for the purchase of NotyAlert on Google Play Store**.
+- **Monetary Cap on Liability**: Because NotyAlert is provided completely free of charge without monetary consideration, in jurisdictions where absolute liability exclusions are restricted, the developer's total aggregate liability arising out of or related to this agreement or the software **shall be strictly limited to the actual amount paid by you for the application (zero / 0.00)**, or the minimum non-waivable statutory amount required by mandatory applicable law.
 
-### 6. Commercial Terms, Billing & Refunds (Google Play Billing)
-- **Merchant of Record**: Distribution, payment processing, tax withholding, and billing for NotyAlert are handled exclusively by **Google Play Store (Google LLC)**. The developer has no direct access to your financial accounts or credit card data.
-- **Refund Policy**: All refund requests are governed solely by the **Google Play Refund Policy**. If you are unsatisfied with the app, you must submit your refund request directly through Google Play's automated refund tools within the timeframes established by Google.
-- **European Union Consumers**: Pursuant to the EU Consumer Rights Directive (Directive 2011/83/EU), you acknowledge and agree that digital performance begins immediately upon the start of download/installation and you expressly waive your 14-day statutory right of withdrawal in accordance with digital content supply rules.
+### 6. Free Access, Official Distribution & No In-App Purchases
+- **Free-of-Charge Distribution**: Downloading, installing, and using NotyAlert through **Google Play Store (Google LLC)** is completely free. The developer does not charge for the application, does not collect or access financial accounts, payment instruments, or credit card data, and does not process commercial transactions within the app.
+- **No In-App Purchases or Refunds**: Because there are no fees, subscriptions, or in-app purchases, recurring charges, billing, and refund procedures do not apply. Any copy obtained outside the official Google Play Store is unauthorized.
 
 ### 7. Updates, Severability, Governing Law & Jurisdiction
 - **Updates**: The developer reserves the right to release updates, feature improvements, or bug fixes via Google Play Store, and to amend these Terms. Continued use of the app constitutes acceptance of any modified terms.

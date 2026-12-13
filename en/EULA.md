@@ -1,18 +1,18 @@
 # End User License Agreement (EULA) - NotyAlert
 
-**Last updated**: November 6, 2026  
+**Last updated**: December 13, 2026  
 **Application**: NotyAlert (Android)  
 **Developer**: Mario Lira (<mario.alberto.lira.zamora@gmail.com>)
 
 ---
 
 ### 1. License Grant (Licensed, Not Sold) & Software Scope
-Subject to your lawful purchase and download of the application through the Google Play Store, you are granted a personal, individual, non-exclusive, non-transferable, revocable, and non-sublicensable license to install and use **NotyAlert** on personal Android devices associated with your Google Play Store user account.  
-**THE SOFTWARE IS LICENSED, NOT SOLD.** Your purchase of NotyAlert via Google Play confers only a strictly regulated right of use under this agreement and does not constitute a sale of the application, its underlying source code, or any associated intellectual property rights.  
+Subject to your lawful, free-of-charge download and installation of the application through the Google Play Store, you are granted a personal, royalty-free, individual, non-exclusive, non-transferable, revocable, and non-sublicensable license to install and use **NotyAlert** on personal Android devices associated with your Google Play Store user account.  
+**THE SOFTWARE IS LICENSED FREE OF CHARGE, NOT SOLD.** Your free download of NotyAlert via Google Play confers only a strictly regulated right of use under this agreement and does not constitute a sale of the application, its underlying source code, or any associated intellectual property rights.  
 You acknowledge and agree that NotyAlert is an informational personal organization utility that schedules local reminders using the Android system scheduler (`AlarmManager`) and delivers standard visual and auditory notifications (`POST_NOTIFICATIONS`), including user-configured persistence modes (*Nagging Mode*). NotyAlert **is NOT an emergency continuous hardware alarm system or a mission-critical safety tool**.
 
 ### 2. Intellectual Property Rights
-All intellectual property rights, copyrights, source code, object code, algorithms, graphic design, visual assets, trademarks, logos, software architecture, and related documentation of NotyAlert belong exclusively to the developer, Mario Lira, protected under the laws of the United Mexican States (including the Federal Copyright Law and the Federal Law for the Protection of Industrial Property) and applicable international copyright treaties and conventions. The license granted herein does not transfer any title or ownership rights.
+All intellectual property rights, copyrights, source code, object code, algorithms, graphic design, visual assets, trademarks, logos, software architecture, and related documentation of NotyAlert belong exclusively to the developer, Mario Lira, protected under the laws of the United Mexican States (including the Federal Copyright Law and the Federal Law for the Protection of Industrial Property) and applicable international copyright treaties and conventions. The free license granted herein does not transfer any title or ownership rights.
 
 ### 3. Strict License Restrictions
 You are expressly prohibited from engaging in, directly or indirectly, on your own or through any third party, whether for commercial, non-commercial, educational, research, personal, or non-profit purposes:
@@ -35,7 +35,7 @@ You are expressly prohibited from engaging in, directly or indirectly, on your o
 
 ### 5. License Termination & Survival of Terms
 This license is effective upon downloading or using the software and remains in force until terminated. Your rights under this license will terminate automatically without notice if you fail to comply with any terms or restrictions of this agreement, or if you use the application for any unauthorized use case set forth in Section 4.  
-Upon license termination, you must immediately uninstall NotyAlert from all your devices and destroy all whole or partial copies. Termination of this license due to user breach does not entitle you to any refund.  
+Upon license termination, you must immediately uninstall NotyAlert from all your devices and destroy all whole or partial copies. Termination of this license due to user breach does not entitle you to any compensation or damages.  
 **Survival Clause**: The provisions in Section 2 (Intellectual Property), Section 4 (High-Risk Activities Exclusion), Section 6 (Governing Law & Jurisdiction), and the liability limitations and indemnification provisions established in the Terms and Conditions shall indefinitely survive any termination or expiration of this agreement.
 
 ### 6. Governing Law, Severability & Jurisdiction
