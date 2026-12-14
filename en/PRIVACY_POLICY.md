@@ -1,8 +1,8 @@
 # Privacy Policy - NotyAlert
 
-**Last updated**: November 6, 2026  
+**Last updated**: December 13, 2026  
 **Application**: NotyAlert (Android)  
-**Data Controller**: Mario Lira (<mario.alberto.lira.zamora@gmail.com>)
+**Data Controller**: Mario Lira (<sopportappmar@gmail.com>)
 
 ---
 
@@ -47,7 +47,7 @@ Because NotyAlert collects zero personal information, it provides a safe digital
 ### 7. Official Privacy Contact Information
 For any questions, requests, or inquiries regarding this Privacy Policy or the exercise of your data protection rights, please contact the developer:  
 - **Data Controller**: Mario Lira  
-- **Contact Email**: `mario.alberto.lira.zamora@gmail.com`  
+- **Contact Email**: `sopportappmar@gmail.com`  
 - **Country**: United Mexican States
 
 ### 8. Amendments & Governing Law

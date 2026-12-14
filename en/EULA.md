@@ -2,7 +2,7 @@
 
 **Last updated**: December 13, 2026  
 **Application**: NotyAlert (Android)  
-**Developer**: Mario Lira (<mario.alberto.lira.zamora@gmail.com>)
+**Developer**: Mario Lira (<sopportappmar@gmail.com>)
 
 ---
 
